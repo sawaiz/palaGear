@@ -1,0 +1,26 @@
+# Android / Lineage build trees (never commit these)
+out/
+.repo/
+/android/
+lineage/
+
+# Prebuilt APKs and large binaries (use Git LFS or download scripts instead)
+*.apk
+*.img
+*.zip
+*.obf
+*.so
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.iml
+
+# Logs and local notes
+*.log
+.ccache/
+local.properties
